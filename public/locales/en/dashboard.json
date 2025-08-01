@@ -1,0 +1,106 @@
+{
+  "common": {
+    "welcome": "Welcome, {{name}}",
+    "loading": "Loading...",
+    "noData": "No data available",
+    "viewAll": "View All",
+    "seeMore": "See More",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "thisWeek": "This Week",
+    "lastWeek": "Last Week",
+    "thisMonth": "This Month",
+    "lastMonth": "Last Month"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "sessions": "Sessions",
+    "coaches": "Coaches",
+    "resources": "Resources",
+    "messages": "Messages",
+    "settings": "Settings",
+    "profile": "Profile",
+    "signOut": "Sign Out"
+  },
+  "clientDashboard": {
+    "upcomingSessions": "Upcoming Sessions",
+    "noUpcomingSessions": "No upcoming sessions. Book a session to get started.",
+    "bookSession": "Book a Session",
+    "aiInsights": "AI Insights",
+    "noInsights": "Complete a session to receive AI-powered insights.",
+    "recentCoaches": "Recent Coaches",
+    "noRecentCoaches": "You haven't worked with any coaches yet.",
+    "progressOverview": "Progress Overview",
+    "goalCompletion": "Goal Completion",
+    "recentActivity": "Recent Activity"
+  },
+  "coachDashboard": {
+    "upcomingSessions": "Upcoming Sessions",
+    "noUpcomingSessions": "No upcoming sessions scheduled.",
+    "clientOverview": "Client Overview",
+    "activeClients": "Active Clients",
+    "sessionCompletion": "Session Completion",
+    "recentActivity": "Recent Activity",
+    "earnings": "Earnings",
+    "pendingReviews": "Pending Reviews"
+  },
+  "sessions": {
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "cancelled": "Cancelled",
+    "bookSession": "Book a Session",
+    "joinSession": "Join Session",
+    "reschedule": "Reschedule",
+    "cancel": "Cancel",
+    "sessionDetails": "Session Details",
+    "with": "with",
+    "noUpcoming": "No upcoming sessions scheduled.",
+    "noPast": "No past sessions found.",
+    "noCancelled": "No cancelled sessions found.",
+    "status": {
+      "scheduled": "Scheduled",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "noShow": "No Show"
+    }
+  },
+  "coaches": {
+    "findCoach": "Find a Coach",
+    "featuredCoaches": "Featured Coaches",
+    "allCoaches": "All Coaches",
+    "searchPlaceholder": "Search by name, specialty, or expertise",
+    "filters": {
+      "specialties": "Specialties",
+      "availability": "Availability",
+      "price": "Price Range",
+      "experience": "Experience",
+      "rating": "Rating"
+    },
+    "coachProfile": {
+      "about": "About",
+      "specialties": "Specialties",
+      "experience": "Experience",
+      "education": "Education",
+      "certifications": "Certifications",
+      "reviews": "Reviews",
+      "availability": "Availability",
+      "bookSession": "Book a Session"
+    }
+  },
+  "profile": {
+    "personalInfo": "Personal Information",
+    "accountSettings": "Account Settings",
+    "billing": "Billing & Payments",
+    "notifications": "Notifications",
+    "privacy": "Privacy & Security",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "timezone": "Timezone",
+    "bio": "Bio",
+    "saveChanges": "Save Changes",
+    "changePassword": "Change Password",
+    "deleteAccount": "Delete Account"
+  }
+}

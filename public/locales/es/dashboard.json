@@ -1,0 +1,37 @@
+{
+  "common": {
+    "welcome": "Bienvenido, {{name}}",
+    "loading": "Cargando...",
+    "noData": "No hay datos disponibles",
+    "viewAll": "Ver Todo",
+    "seeMore": "Ver Más",
+    "today": "Hoy",
+    "yesterday": "Ayer",
+    "thisWeek": "Esta Semana",
+    "lastWeek": "Semana Pasada",
+    "thisMonth": "Este Mes",
+    "lastMonth": "Mes Pasado"
+  },
+  "navigation": {
+    "dashboard": "Panel",
+    "sessions": "Sesiones",
+    "coaches": "Coaches",
+    "resources": "Recursos",
+    "messages": "Mensajes",
+    "settings": "Configuración",
+    "profile": "Perfil",
+    "signOut": "Cerrar Sesión"
+  },
+  "clientDashboard": {
+    "upcomingSessions": "Próximas Sesiones",
+    "noUpcomingSessions": "No hay próximas sesiones. Reserva una sesión para comenzar.",
+    "bookSession": "Reservar una Sesión",
+    "aiInsights": "Perspectivas de IA",
+    "noInsights": "Completa una sesión para recibir perspectivas impulsadas por IA.",
+    "recentCoaches": "Coaches Recientes",
+    "noRecentCoaches": "Aún no has trabajado con ningún coach.",
+    "progressOverview": "Resumen de Progreso",
+    "goalCompletion": "Cumplimiento de Objetivos",
+    "recentActivity": "Actividad Reciente"
+  }
+}

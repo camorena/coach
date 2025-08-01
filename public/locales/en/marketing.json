@@ -1,0 +1,157 @@
+{
+  "hero": {
+    "title": "AI-Powered Coaching that Transforms Your Potential",
+    "subtitle": "Connect with expert coaches, get personalized guidance, and achieve your goals with our innovative AI-enhanced coaching platform.",
+    "userCount": "Join {{count}}+ clients already transforming their lives"
+  },
+  "features": {
+    "title": "Comprehensive Features for Transformative Coaching",
+    "subtitle": "Everything you need to connect, learn, and grow with professional coaches and AI-powered insights.",
+    "aiCoaching": {
+      "title": "AI-Enhanced Coaching",
+      "description": "Our platform combines human expertise with AI technology to provide personalized coaching experiences."
+    },
+    "expertCoaches": {
+      "title": "Expert Coaches",
+      "description": "Connect with vetted, experienced coaches specialized in various fields and methodologies."
+    },
+    "scheduling": {
+      "title": "Seamless Scheduling",
+      "description": "Book sessions effortlessly with our intuitive calendar that syncs with your preferred tools."
+    },
+    "videoConferencing": {
+      "title": "HD Video Conferencing",
+      "description": "Enjoy high-quality video sessions with screen sharing and recording capabilities."
+    },
+    "progressTracking": {
+      "title": "Progress Tracking",
+      "description": "Monitor your growth with comprehensive analytics and AI-powered insights."
+    },
+    "resourceLibrary": {
+      "title": "Resource Library",
+      "description": "Access curated materials and exercises to supplement your coaching journey."
+    }
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Real stories from professionals who have experienced the transformative power of Coaching724."
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Choose the plan that's right for your coaching journey.",
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "discount": "{{percent}}% off",
+    "mostPopular": "Most Popular",
+    "month": "/month",
+    "basic": {
+      "name": "Basic",
+      "description": "Essential coaching features for individuals",
+      "features": [
+        "1 coaching session per month",
+        "AI-powered chat support",
+        "Goal tracking dashboard",
+        "Resource library access",
+        "Email support"
+      ]
+    },
+    "professional": {
+      "name": "Professional",
+      "description": "Advanced coaching for growing professionals",
+      "features": [
+        "4 coaching sessions per month",
+        "Priority scheduling",
+        "AI insights and recommendations",
+        "Session recordings",
+        "Personalized action plans",
+        "Progress analytics",
+        "Priority support"
+      ]
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "description": "Premium coaching for leadership teams",
+      "features": [
+        "10 coaching sessions per month",
+        "Dedicated coach assignment",
+        "Team analytics dashboard",
+        "Custom resource development",
+        "Organizational insights",
+        "API access",
+        "24/7 priority support",
+        "Quarterly strategy sessions"
+      ]
+    },
+    "enterpriseSolutions": {
+      "title": "Enterprise Solutions",
+      "description": "Need a custom solution for your organization? We offer tailored coaching programs for teams of all sizes."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions"
+    }
+  },
+  "cta": {
+    "title": "Ready to Transform Your Potential?",
+    "subtitle": "Join thousands of professionals who are achieving their goals with personalized coaching and AI insights."
+  },
+  "about": {
+    "mission": {
+      "title": "Our Mission",
+      "description": "We're on a mission to democratize access to high-quality coaching through technology that amplifies human expertise."
+    },
+    "story": {
+      "title": "The Coaching724 Story",
+      "tagline": "Making exceptional coaching accessible to everyone, everywhere."
+    },
+    "values": {
+      "title": "Our Core Values",
+      "humanCentered": {
+        "title": "Human-Centered",
+        "description": "We believe in the irreplaceable value of human connection, empathy, and expertise."
+      },
+      "technologyEnhanced": {
+        "title": "Technology-Enhanced",
+        "description": "We leverage AI to amplify human potential, not replace it."
+      },
+      "continuousGrowth": {
+        "title": "Continuous Growth",
+        "description": "We're committed to lifelong learning and constant improvement."
+      },
+      "accessibleExcellence": {
+        "title": "Accessible Excellence",
+        "description": "We strive to make world-class coaching available to everyone."
+      }
+    },
+    "team": {
+      "title": "Leadership Team"
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions about Coaching724? Our team is here to help.",
+    "contactInfo": {
+      "title": "Contact Information",
+      "description": "Reach out to us through the form or use the contact information below.",
+      "email": "Email",
+      "phone": "Phone",
+      "office": "Office"
+    },
+    "form": {
+      "title": "Send Us a Message",
+      "description": "Fill out the form below and we'll get back to you as soon as possible.",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone (Optional)",
+      "subject": "Subject",
+      "message": "Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "successDetail": "Thank you for reaching out. We'll respond to your inquiry shortly.",
+      "sendAnother": "Send another message"
+    }
+  },
+  "blog": {
+    "title": "Coaching Insights",
+    "subtitle": "Articles, guides, and success stories from our coaches and AI research team."
+  }
+}

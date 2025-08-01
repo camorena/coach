@@ -1,0 +1,10 @@
+# These owners will be the default owners for everything in the repo.
+* @coaching724-admin
+
+# Specific ownership for different parts of the codebase
+/src/components/ @coaching724-ui-team
+/src/hooks/ @coaching724-core-team
+/src/services/ @coaching724-api-team
+/src/pages/ @coaching724-ui-team
+/.github/ @coaching724-devops
+/scripts/ @coaching724-devops

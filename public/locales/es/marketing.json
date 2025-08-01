@@ -1,0 +1,52 @@
+{
+  "hero": {
+    "title": "Coaching Potenciado por IA que Transforma tu Potencial",
+    "subtitle": "Conéctate con coaches expertos, recibe orientación personalizada y alcanza tus objetivos con nuestra innovadora plataforma de coaching mejorada con IA.",
+    "userCount": "Únete a más de {{count}} clientes que ya están transformando sus vidas"
+  },
+  "features": {
+    "title": "Características Completas para un Coaching Transformador",
+    "subtitle": "Todo lo que necesitas para conectar, aprender y crecer con coaches profesionales e información potenciada por IA.",
+    "aiCoaching": {
+      "title": "Coaching Mejorado con IA",
+      "description": "Nuestra plataforma combina la experiencia humana con tecnología de IA para proporcionar experiencias de coaching personalizadas."
+    },
+    "expertCoaches": {
+      "title": "Coaches Expertos",
+      "description": "Conéctate con coaches experimentados y verificados, especializados en diversos campos y metodologías."
+    },
+    "scheduling": {
+      "title": "Programación Sin Complicaciones",
+      "description": "Reserva sesiones sin esfuerzo con nuestro intuitivo calendario que se sincroniza con tus herramientas preferidas."
+    },
+    "videoConferencing": {
+      "title": "Videoconferencia en HD",
+      "description": "Disfruta de sesiones de video de alta calidad con capacidades de compartir pantalla y grabación."
+    },
+    "progressTracking": {
+      "title": "Seguimiento de Progreso",
+      "description": "Monitorea tu crecimiento con análisis completos e información potenciada por IA."
+    },
+    "resourceLibrary": {
+      "title": "Biblioteca de Recursos",
+      "description": "Accede a materiales y ejercicios seleccionados para complementar tu viaje de coaching."
+    }
+  },
+  "testimonials": {
+    "title": "Lo Que Dicen Nuestros Clientes",
+    "subtitle": "Historias reales de profesionales que han experimentado el poder transformador de Coaching724."
+  },
+  "pricing": {
+    "title": "Precios Simples y Transparentes",
+    "subtitle": "Elige el plan adecuado para tu viaje de coaching.",
+    "monthly": "Mensual",
+    "annual": "Anual",
+    "discount": "{{percent}}% de descuento",
+    "mostPopular": "Más Popular",
+    "month": "/mes"
+  },
+  "cta": {
+    "title": "¿Listo para Transformar tu Potencial?",
+    "subtitle": "Únete a miles de profesionales que están alcanzando sus objetivos con coaching personalizado e información de IA."
+  }
+}

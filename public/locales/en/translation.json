@@ -1,0 +1,33 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "pricing": "Pricing",
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Contact",
+    "login": "Log In",
+    "signup": "Sign Up"
+  },
+  "footer": {
+    "about": "About Us",
+    "careers": "Careers",
+    "press": "Press",
+    "contact": "Contact",
+    "features": "Features",
+    "pricing": "Pricing",
+    "testimonials": "Testimonials",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "support": "Support",
+    "documentation": "Documentation",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "cookies": "Cookies",
+    "company": "Company",
+    "product": "Product",
+    "resources": "Resources",
+    "description": "Coaching724 combines human expertise with AI technology to provide personalized coaching for personal and professional growth.",
+    "rights": "All rights reserved."
+  }
+}

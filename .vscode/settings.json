@@ -1,0 +1,52 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  },
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "css.validate": false,
+  "tailwindCSS.emmetCompletions": true,
+  "tailwindCSS.includeLanguages": {
+    "typescript": "javascript",
+    "typescriptreact": "javascript"
+  },
+  "tailwindCSS.experimental.classRegex": [
+    ["cva\(([^)]*)\)", "[\"']*).*?[\"']([^\"']"]
+  ],
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/CVS": true,
+    "**/.DS_Store": true,
+    "**/node_modules": false
+  },
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "*.tsx": ".test.tsx, .stories.tsx",
+    "*.ts": ".test.ts",
+    "package.json": "pnpm-lock.yaml, .npmrc, .nvmrc, .eslintrc.js, .prettierrc, .lintstagedrc"
+  },
+  "cSpell.words": [
+    "Coaching724",
+    "headlessui",
+    "pnpm",
+    "radix",
+    "storybook",
+    "supabase",
+    "tailwindcss",
+    "typescriptreact",
+    "vitest"
+  ]
+}

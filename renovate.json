@@ -1,0 +1,57 @@
+{
+  "": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:base"],
+  "packageRules": [
+    {
+      "matchPackagePatterns": ["^@types/"],
+      "groupName": "typescript definitions",
+      "automerge": true
+    },
+    {
+      "matchPackagePatterns": ["^eslint", "^@typescript-eslint/"],
+      "groupName": "eslint packages",
+      "automerge": true
+    },
+    {
+      "matchPackagePatterns": ["^@storybook/"],
+      "groupName": "storybook packages",
+      "automerge": true
+    },
+    {
+      "matchPackagePatterns": ["^tailwindcss", "^@tailwindcss/"],
+      "groupName": "tailwind packages",
+      "automerge": true
+    },
+    {
+      "matchPackagePatterns": ["^@headlessui/"],
+      "groupName": "headlessui packages",
+      "automerge": true
+    },
+    {
+      "matchPackagePatterns": ["^@radix-ui/"],
+      "groupName": "radix-ui packages",
+      "automerge": true
+    },
+    {
+      "matchPackagePatterns": [
+        "^react$",
+        "^react-dom$",
+        "^@types/react$",
+        "^@types/react-dom$"
+      ],
+      "groupName": "react packages"
+    }
+  ],
+  "automerge": false,
+  "major": {
+    "automerge": false
+  },
+  "minor": {
+    "automerge": true
+  },
+  "patch": {
+    "automerge": true
+  },
+  "labels": ["dependencies"],
+  "schedule": ["every weekend"]
+}

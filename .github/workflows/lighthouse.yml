@@ -1,0 +1,75 @@
+name: Lighthouse CI
+
+on:
+  deployment_status:
+  workflow_dispatch:
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    if: ${{ github.event.deployment_status.state == 'success' || github.event_name == 'workflow_dispatch' }}
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Audit URLs using Lighthouse
+        id: lighthouse_audit
+        uses: treosh/lighthouse-ci-action@v9
+        with:
+          urls: |
+            ${{ github.event.deployment_status.target_url || 'https://coaching724.com' }}
+          uploadArtifacts: true
+          temporaryPublicStorage: true
+          
+      - name: Format lighthouse score
+        id: format_lighthouse_score
+        uses: actions/github-script@v6
+        with:
+          script: |
+            const results = ${{ steps.lighthouse_audit.outputs.manifest }}
+            
+            const links = results.map(result => {
+              const url = new URL(result.url).pathname
+              return url === '/' ? 'Homepage' : url
+            })
+            
+            const scores = results.map(result => {
+              const { categories } = result.summary
+              return {
+                performance: categories.performance * 100,
+                accessibility: categories.accessibility * 100,
+                'best-practices': categories['best-practices'] * 100,
+                seo: categories.seo * 100,
+                pwa: categories.pwa * 100
+              }
+            })
+            
+            const scoreWithEmojis = (score) => {
+              if (score >= 90) return 
+              if (score >= 50) return 
+              return 
+            }
+            
+            let comment = '## ⚡️ Lighthouse Report\n\n'
+            
+            comment += '| Category | Score |\n'
+            comment += '| --- | --- |\n'
+            
+            const scoresToShow = [
+              'performance',
+              'accessibility',
+              'best-practices',
+              'seo'
+            ]
+            
+            for (const key of scoresToShow) {
+              const score = scores[0][key].toFixed(0)
+              comment += `| ${key.charAt(0).toUpperCase() + key.slice(1)} | ${scoreWithEmojis(score)} |\n`
+            }
+            
+            comment += '\n'
+            
+            for (const result of results) {
+              comment += `🔗 [Lighthouse report](${result.summary.reportUrl})\n`
+            }
+            
+            core.setOutput('comment', comment)

@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
+    depends_on:
+      - supabase
+    networks:
+      - coaching724-network
+
+  supabase:
+    image: supabase/supabase-local
+    ports:
+      - "54321:54321"
+      - "54322:54322"
+    volumes:
+      - supabase-data:/var/lib/postgresql/data
+    networks:
+      - coaching724-network
+
+networks:
+  coaching724-network:
+    driver: bridge
+
+volumes:
+  supabase-data:

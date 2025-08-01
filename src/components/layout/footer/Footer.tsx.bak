@@ -1,0 +1,138 @@
+import React from 'react'
+import { Link } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
+
+export interface FooterProps {
+  className?: string
+}
+
+export const Footer: React.FC<FooterProps> = ({
+  className = '',
+}) => {
+  const { t } = useTranslation()
+  const currentYear = new Date().getFullYear()
+
+  const footerLinks = {
+    company: [
+      { name: t('footer.about'), path: '/about' },
+      { name: t('footer.careers'), path: '/careers' },
+      { name: t('footer.press'), path: '/press' },
+      { name: t('footer.contact'), path: '/contact' },
+    ],
+    product: [
+      { name: t('footer.features'), path: '/features' },
+      { name: t('footer.pricing'), path: '/pricing' },
+      { name: t('footer.testimonials'), path: '/testimonials' },
+      { name: t('footer.faq'), path: '/faq' },
+    ],
+    resources: [
+      { name: t('footer.blog'), path: '/blog' },
+      { name: t('footer.support'), path: '/support' },
+      { name: t('footer.documentation'), path: '/docs' },
+      { name: t('footer.terms'), path: '/terms' },
+      { name: t('footer.privacy'), path: '/privacy' },
+    ],
+    socials: [
+      { name: 'Twitter', path: 'https://twitter.com' },
+      { name: 'LinkedIn', path: 'https://linkedin.com' },
+      { name: 'Instagram', path: 'https://instagram.com' },
+      { name: 'Facebook', path: 'https://facebook.com' },
+    ],
+  }
+
+  return (
+    <footer className={`bg-white dark:bg-background-dark border-t border-muted/10 py-12 ${className}`}>
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+          <div className="lg:col-span-2">
+            <Link to="/" className="flex items-center gap-2 mb-4">
+              <div className="text-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-8 h-8">
+                  <path fillRule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm-2.625 6c-.54 0-.828.419-.936.634a1.96 1.96 0 00-.189.866c0 .298.059.605.189.866.108.215.395.634.936.634.54 0 .828-.419.936-.634.13-.26.189-.568.189-.866 0-.298-.059-.605-.189-.866-.108-.215-.395-.634-.936-.634zm4.314.634c.108-.215.395-.634.936-.634.54 0 .828.419.936.634.13.26.189.568.189.866 0 .298-.059.605-.189.866-.108.215-.395.634-.936.634-.54 0-.828-.419-.936-.634a1.96 1.96 0 01-.189-.866c0-.298.059-.605.189-.866zm2.023 6.828a.75.75 0 10-1.06-1.06 3.75 3.75 0 01-5.304 0 .75.75 0 00-1.06 1.06 5.25 5.25 0 007.424 0z" clipRule="evenodd" />
+                </svg>
+              </div>
+              <span className="text-foreground dark:text-foreground-dark font-display font-bold text-xl">Coaching724</span>
+            </Link>
+            <p className="text-muted max-w-md mb-4">
+              {t('footer.description')}
+            </p>
+            <div className="flex space-x-4">
+              {footerLinks.socials.map((social) => (
+                
+                  key={social.name}
+                  href={social.path}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-muted hover:text-primary transition-colors"
+                  aria-label={social.name}
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+                  </svg>
+                </a>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <h3 className="font-semibold text-foreground dark:text-foreground-dark mb-4">{t('footer.company')}</h3>
+            <ul className="space-y-2">
+              {footerLinks.company.map((link) => (
+                <li key={link.path}>
+                  <Link to={link.path} className="text-muted hover:text-primary transition-colors">
+                    {link.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="font-semibold text-foreground dark:text-foreground-dark mb-4">{t('footer.product')}</h3>
+            <ul className="space-y-2">
+              {footerLinks.product.map((link) => (
+                <li key={link.path}>
+                  <Link to={link.path} className="text-muted hover:text-primary transition-colors">
+                    {link.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="font-semibold text-foreground dark:text-foreground-dark mb-4">{t('footer.resources')}</h3>
+            <ul className="space-y-2">
+              {footerLinks.resources.map((link) => (
+                <li key={link.path}>
+                  <Link to={link.path} className="text-muted hover:text-primary transition-colors">
+                    {link.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-12 pt-8 border-t border-muted/10 flex flex-col md:flex-row justify-between items-center">
+          <p className="text-muted text-sm mb-4 md:mb-0">
+            &copy; {currentYear} Coaching724. {t('footer.rights')}
+          </p>
+          <div className="flex space-x-4 text-sm text-muted">
+            <Link to="/terms" className="hover:text-primary transition-colors">
+              {t('footer.terms')}
+            </Link>
+            <Link to="/privacy" className="hover:text-primary transition-colors">
+              {t('footer.privacy')}
+            </Link>
+            <Link to="/cookies" className="hover:text-primary transition-colors">
+              {t('footer.cookies')}
+            </Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  )
+}
+
+export default Footer

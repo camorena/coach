@@ -1,0 +1,46 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+    groups:
+      react:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "@types/react"
+          - "@types/react-dom"
+      eslint:
+        patterns:
+          - "eslint*"
+          - "@typescript-eslint/*"
+      storybook:
+        patterns:
+          - "@storybook/*"
+          - "storybook"
+      tailwind:
+        patterns:
+          - "tailwindcss"
+          - "@tailwindcss/*"
+      headless-ui:
+        patterns:
+          - "@headlessui/*"
+      radix-ui:
+        patterns:
+          - "@radix-ui/*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: ["5.x"]
+    labels:
+      - "dependencies"
+      
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 10
+    labels:
+      - "ci"
+      - "dependencies"
